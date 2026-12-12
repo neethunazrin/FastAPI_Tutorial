@@ -1,0 +1,23 @@
+[
+  {
+    "message_id": 101,
+    "sender": "Neethu",
+    "receiver": "Rahul",
+    "message": "Hello! How are you?",
+    "status": "sent"
+  },
+  {
+    "message_id": 102,
+    "sender": "Rahul",
+    "receiver": "Neethu",
+    "message": "I am doing good!",
+    "status": "delivered"
+  },
+  {
+    "message_id": 103,
+    "sender": "Neethu",
+    "receiver": "Rahul",
+    "message": "Let's meet tomorrow.",
+    "status": "read"
+  }
+]
